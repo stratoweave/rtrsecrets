@@ -3,8 +3,8 @@ fingerprint = 0x04529d8d2b029f28
 dependencies = {
     "xcrypt": (
         repo_url="https://github.com/stratoweave/actxcrypt",
-        url="https://github.com/stratoweave/actxcrypt/archive/c9b0f10ed251365428d63f878e2b7e74a0873e6c.zip",
-        hash="N-V-__8AAOuoAADqX7mHmt0e0ymhqZtP44T6g6jGU0MxaYAK"
+        url="https://github.com/stratoweave/actxcrypt/archive/ed7751223974fc3367efb067070f1f60486d0c86.zip",
+        hash="N-V-__8AAAitAACh_GZmnIcP65X50wKDNIph5VCou66_4UWx"
     )
 }
 zig_dependencies = {}
